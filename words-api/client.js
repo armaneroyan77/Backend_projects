@@ -9,8 +9,8 @@ async function createDate(body){
         body: JSON.stringify({
             w: 'Arman',
             tr: "Արման",
-            ctx: "Arman is strong",
-            book: "strongMan.pdf"
+            ctx: "Arman study in picsart",
+            book: "ccc.pdf"
         })}
     
     );
