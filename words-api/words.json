@@ -1,0 +1,36 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "w": "giraf",
+      "tr": "ընձուղտ",
+      "ctx": "the giraf is so huge",
+      "book": "book1.pdf",
+      "createAt": "2026-12-11T17:51:00.000Z"
+    },
+    {
+      "id": 2,
+      "w": "lion",
+      "tr": "Առյուծ",
+      "ctx": "the lion is so eating giraf",
+      "book": "book2.pdf",
+      "createAt": "2026-12-11T17:52:00.000Z"
+    },
+    {
+      "w": "hi",
+      "tr": "հի",
+      "ctx": "hi hi hi",
+      "book": "hihihi.pdf",
+      "id": 3
+    },
+    {
+      "w": "e",
+      "tr": "է",
+      "ctx": "ee",
+      "book": "eee.pdf",
+      "createAt": "2026-12-12T08:54:20.887Z",
+      "id": 4
+    }
+  ],
+  "nextid": 5
+}
