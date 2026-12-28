@@ -1,21 +1,19 @@
 $kind: http-request
 description: ""
-url: http://localhost:4000/auth/register
+url: http://localhost:4000/notes/6eaa90a8-822e-430c-9978-5ef2b4ed150e
 method: POST
 headers:
-  - key: ""
-    value: ""
-    disabled: true
-    description: ""
+  "": ""
 body:
   type: json
   content: |-
     {
-      "email": "anna@test.com",
-      "password": "Anna12345",
-      "fname": "Anna",
-      "lname": "Hakobyan",
-      "phoneNumber": "+37491000001"
+        "title": "whoooooo",
+        "text": "what are you doing"
     }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0446}}"
 examples: .resources/New Request.resources/examples
 order: 1000

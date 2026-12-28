@@ -82,3 +82,24 @@ export const changeNote = (req, res) => {
     notes[searchNoteIndex] = newNote;
     res.status(200).json(newNote);
 }
+
+export const deleteNoteById = (req, res) => {
+    const noteId = req.params.noteId;
+    const findNoteIndex = notes.findIndex(note => note.noteId === noteId);
+    if(findNoteIndex === -1){
+        return res.status(404).json({
+            error: 'NOT_FOUND',
+            message: 'Note not found.'
+        })
+    }
+
+    if(notes[findNoteIndex].userId !== req.user.userId && req.user.role !== 'admin'){
+        return res.status(403).json({
+            error: 'FORBIDDEN',
+            message: 'You do not have access to this note.'
+        })
+    }
+
+    notes.splice(findNoteIndex, 1);
+    res.status(204).end();
+}
