@@ -17,7 +17,7 @@ export default function pushAdmin(){
     }
     const hashedPassword = bcrypt.hashSync(password, 12);
     const admin = {
-            id: crypto.randomUUID(),
+            userId: crypto.randomUUID(),
             role: 'admin',
             firstName: 'Arman',
             lastName: 'Eroyan',
