@@ -34,5 +34,4 @@ console.log(
 
 
 const greet = require('greet');
-
 console.log(greet('Arman'));

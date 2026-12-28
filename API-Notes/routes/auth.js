@@ -1,7 +1,7 @@
 import {Router} from 'express';
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
-import crypto from 'crypto';
+import {randomUUID} from 'crypto';
 import {users} from '../dataBase/store.js';
 import {normalizeEmail} from '../utils/normalizeEmail.js';
 

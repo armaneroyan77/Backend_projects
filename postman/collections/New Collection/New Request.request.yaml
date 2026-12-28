@@ -1,0 +1,21 @@
+$kind: http-request
+description: ""
+url: http://localhost:4000/auth/register
+method: POST
+headers:
+  - key: ""
+    value: ""
+    disabled: true
+    description: ""
+body:
+  type: json
+  content: |-
+    {
+      "email": "anna@test.com",
+      "password": "Anna12345",
+      "fname": "Anna",
+      "lname": "Hakobyan",
+      "phoneNumber": "+37491000001"
+    }
+examples: .resources/New Request.resources/examples
+order: 1000

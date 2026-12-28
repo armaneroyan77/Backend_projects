@@ -10,6 +10,7 @@ const myCache = {};
 function resolveFilename(request, fromDir) {
 
     const filename = path.resolve(fromDir, request);
+    
     function resolveAsFile(basePath) {
 
         if (

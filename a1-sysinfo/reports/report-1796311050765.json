@@ -1,0 +1,21 @@
+{
+  "system": {
+    "os": "Linux",
+    "release": "7.0.0-43-generic",
+    "platform": "linux",
+    "architecture": "x64",
+    "cpu": "AMD Ryzen AI 9 465 w/ Radeon 880M",
+    "availableParallelism": 20,
+    "freeMemoryMB": 23817,
+    "totalMemoryMB": 30887,
+    "uptimeHours": 21.6
+  },
+  "process": {
+    "nodeVersion": "v26.13.1",
+    "v8Version": "14.6.202.34-node.40",
+    "pid": 39669,
+    "heapUsedMB": 5,
+    "rssMB": 49
+  },
+  "createdAt": "2026-12-03T15:17:30.762Z"
+}

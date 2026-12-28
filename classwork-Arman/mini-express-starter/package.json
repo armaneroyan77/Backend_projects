@@ -1,0 +1,17 @@
+{
+  "name": "mini-express-starter",
+  "version": "1.0.0",
+  "description": "Copy `lib/` and `test/` into your project folder (the one you created with `npm init -y`).",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

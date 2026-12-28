@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: http://localhost:4000/auth/register
+  method: POST
+  headers:
+    - key: ""
+      value: ""
+      disabled: true
+      description: ""
+  body:
+    type: json
+    content: |-
+      {
+        "email": "testssa@mail.com",
+        "password": "1234qs56",
+        "fname": "Aram",
+        "lname": "Petrosyan",
+        "phoneNumber": "+37491123456"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "157"
+    ETag: W/"9d-MRH1dYDIsXUfYqiijVtw2n8FQdk"
+    Date: Tue, 22 Dec 2026 08:54:23 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "id": "eecd2443-0108-4dc2-9ba5-9bcb51a4c539",
+        "role": "user",
+        "firstName": "Aram",
+        "lastName": "Petrosyan",
+        "phoneNumber": "+37491123456",
+        "email": "testssa@mail.com"
+      }
+order: 1000
