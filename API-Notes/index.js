@@ -15,19 +15,19 @@ app.use(express.json());
 app.use('/auth', routerAuth);
 app.use('/admin', routerAdmin);
 app.use('/notes', routerNotes);
+
 app.use((req, res) => {
-    return res.status(404).json({
-        error: "Not Found!"
-    })
-})
-app.use((req, res, next) => {
     return res.status(404).json({
         error:'Not Found'        
     })
 })
+
 app.use((err,req, res, next) => {
-    return res.status(500).json({
-        err:'Internal Server Error!'
+    const statusCode = err.code || 500;
+    return res.status(statusCode).json({
+        error: (statusCode === 500)? 
+        'Internal Server Error. ':
+        err.message
     })
 })
 
