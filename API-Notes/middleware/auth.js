@@ -15,8 +15,8 @@ export const authentication = (req, res, next) => {
             issuer: 'my-api',
             audience: 'my-client',
         });
-        const {id, role} = payload;
-        req.user = {id, role};
+        const {userId, role} = payload;
+        req.user = {userId, role};
     }catch(error){
         console.log(error.name, error.message);
         if(error.name === 'TokenExpiredError'){

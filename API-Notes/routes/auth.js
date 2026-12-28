@@ -32,7 +32,7 @@ router.post('/register', async (req, res) => {
     }
     const hashedPassword = await bcrypt.hash(user.password, 12);
     const userObject = {
-        id: crypto.randomUUID(),
+        userId: crypto.randomUUID(),
         role: 'user',
         firstName: user.fname,
         lastName: user.lname,
@@ -59,7 +59,7 @@ router.post('/login', async (req, res) => {
             "message": "Invalid email or password."
         })
     }
-    const {id, role} = user;
+    const {userId, role} = user;
     const token = jwt.sign(
         {role, id},
         SECRET_KEY,
