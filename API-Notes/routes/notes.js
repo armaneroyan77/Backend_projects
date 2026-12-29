@@ -1,6 +1,6 @@
 import {Router} from 'express';
 import {authentication} from '../middleware/auth.js';
-import {getNotes, getNotesById, createNote, changeNote, deleteNoteById} from '../controllers/notesControllers.js';
+import {getNotes, getNotesById, createNote, changeNote, deleteNoteById} from '../controllers/notesController.js';
 
 const router = Router();
 router.use(authentication);

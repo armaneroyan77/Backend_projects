@@ -5,9 +5,8 @@ import {logger} from './middleware/logger.js';
 import seed from './dataBase/seed.js';
 import routerAdmin from './routes/admin.js'; 
 import routerNotes from './routes/notes.js';
+import {PORT, HOST} from './config/env.js';
 
-const PORT = Number(process.env.PORT) || 3000;
-const HOST = process.env.HOST || 'localhost';
 const app = express();
 
 app.use(logger);

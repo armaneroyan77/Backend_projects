@@ -1,6 +1,6 @@
 $kind: http-request
 description: ""
-url: http://localhost:4000/notes/6eaa90a8-822e-430c-9978-5ef2b4ed150e
+url: http://localhost:4096/auth/login
 method: POST
 headers:
   "": ""
@@ -8,12 +8,8 @@ body:
   type: json
   content: |-
     {
-        "title": "whoooooo",
-        "text": "what are you doing"
+        "email":"admin@mail.com",
+        "password":"admin123456"
     }
-auth:
-  type: bearer
-  credentials:
-    token: "{{json_web_token_0446}}"
 examples: .resources/New Request.resources/examples
 order: 1000
